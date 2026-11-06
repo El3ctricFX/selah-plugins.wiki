@@ -1,12 +1,11 @@
 <h2>📥 How to Install a Plugin</h2>
-<p>If you downloaded a plugin manually (usually a <code>.zip</code> file), here is how to install it:</p>
+<p>If you downloaded a plugin manually (e.g., from GitHub), here is how to install it:</p>
 <ol>
-  <li>Extract the plugin folder (it should contain a <code>manifest.json</code> and an <code>index.js</code>).</li>
-  <li>Open your Selah vault folder on your computer.</li>
-  <li>Find the hidden <code>.plugins</code> folder (create it if it doesn't exist).</li>
-  <li>Drop the plugin folder inside <code>.plugins</code>.</li>
-  <li>Open Selah and go to <strong>Settings &gt; General</strong> and make sure "Enable plugins" is turned on.</li>
-  <li>Go to <strong>Settings &gt; Plugins</strong> and click <strong>"Reload plugins"</strong>.</li>
+  <li>Extract the plugin folder if it was downloaded as a <code>.zip</code> (it should contain a <code>manifest.json</code> and an <code>index.js</code>).</li>
+  <li>Open Selah and go to <strong>Settings &gt; Plugins</strong>.</li>
+  <li>Click the <strong>Import Plugin</strong> button at the top.</li>
+  <li>Select the plugin folder you extracted.</li>
+  <li>Selah will automatically install it and reload the plugin list.</li>
 </ol>
 <p><em>(Note: The easiest way to install is via the <strong>Community Plugins</strong> tab in Selah, which handles downloading and verification automatically.)</em></p>
 
